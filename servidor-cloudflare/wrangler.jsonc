@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nexo-ai",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-22",
+  "ai": {
+    "binding": "AI"
+  },
+  "vars": {
+    "ALLOWED_ORIGIN": "https://pitisaac19-cell.github.io"
+  }
+}
